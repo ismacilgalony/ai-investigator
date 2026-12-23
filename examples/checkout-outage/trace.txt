@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/app/shop/api/checkout.py", line 48, in post_checkout
+    total = price_order(order, coupon_code)
+  File "/app/shop/pricing.py", line 27, in price_order
+    discount = coupon.percent / 100
+AttributeError: 'NoneType' object has no attribute 'percent'

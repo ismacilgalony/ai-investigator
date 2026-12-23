@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-investigator"
+version = "0.1.0"
+description = "Narrows incidents to likely root causes from logs, stack traces and recent diffs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["anthropic>=2.25,<3", "pydantic>=2.7,<3", "filelock>=3.12"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+investigator = "investigator.cli:main"
+
+[tool.setuptools]
+packages = ["investigator"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,9 @@
+2026-03-14T09:58:02Z INFO  deploy release=v214 started
+2026-03-14T09:59:41Z INFO  deploy release=v214 finished
+2026-03-14T10:00:12Z INFO  checkout order_4410 priced total=58.20
+2026-03-14T10:01:07Z WARN  payments gateway latency 1840ms above target
+2026-03-14T10:02:15Z ERROR checkout order_4417 failed for sam@example.com: 'NoneType' object has no attribute 'percent'
+2026-03-14T10:02:16Z ERROR checkout order_4418 failed for ada@example.com: 'NoneType' object has no attribute 'percent'
+2026-03-14T10:02:31Z INFO  checkout order_4419 priced total=112.00
+2026-03-14T10:02:44Z ERROR checkout order_4421 failed for lee@example.com: 'NoneType' object has no attribute 'percent'
+2026-03-14T10:03:02Z ERROR alerting checkout error rate 38 percent above threshold
