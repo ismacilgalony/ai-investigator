@@ -7,7 +7,7 @@ A command-line tool that reads logs, stack traces and recent diffs, then narrows
 Requires Python 3.10 or later.
 
 ```sh
-git clone https://github.com/ismailgalony/ai-investigator
+git clone https://github.com/ismacilgalony/ai-investigator
 cd ai-investigator
 python -m venv .venv
 source .venv/bin/activate
