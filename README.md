@@ -2,7 +2,7 @@
 
 A command-line tool that reads logs, stack traces and recent diffs, then narrows an incident down to its likely root causes. It proposes a response plan, and nothing from that plan is released until a person approves it.
 
-**Authors:** Claude / Ismacil Galony
+**Authors:** Claude / Ismacil Galony.
 
 **Project history:** I started this project in 2026 and built it with AI assistance. I have maintained all of its files since I started it.
 
