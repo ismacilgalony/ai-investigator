@@ -2,6 +2,8 @@
 
 A command-line tool that reads logs, stack traces and recent diffs, then narrows an incident down to its likely root causes. It proposes a response plan, and nothing from that plan is released until a person approves it.
 
+**Project history:** The commits here date from December 2026, but I started this project well before that. I have maintained all of its files since I started it.
+
 ## Quick start
 
 Requires Python 3.10 or later.
